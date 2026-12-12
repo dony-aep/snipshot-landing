@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-12
+
 ### Changed
 
 - Rewrote `README.md` and `README.es.md`. Both now open by saying the repository is the
@@ -18,6 +20,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Both READMEs now also cover `npm run clean`, the
   `page.tsx`/`content.tsx` split, the translation files and the Vercel deploy. It installs
   with `npm ci`, since the repository commits `package-lock.json`.
+- Upgraded `framer-motion` 14.9.0 → 15.0.2. The site needed no code changes.
+- Updated Next.js and `eslint-config-next` 16.4.5 → 16.5.1, and `lucide-react`,
+  `simple-icons`, `tailwind-merge`, Tailwind CSS, the Radix UI primitives and the Node
+  and React types to their current patches and minors. TypeScript 7 and ESLint 10 stay
+  out for the same reasons as in 0.5.1.
+
+### Security
+
+- Patched `cross-spawn` 7.0.6 → 7.1.2, which closes three injection bugs on Windows:
+  GHSA-ghv9-86vm-4v8m (CVE-2026-137199, critical), GHSA-m6qr-m48x-3xhh (CVE-2026-137198,
+  high) and GHSA-w3gc-668g-rf8f (CVE-2026-137197, high). Only ESLint uses it here.
+- Patched `minimatch` 10.2.6 → 11.0.12 (GHSA-g3hv-75wg-m249, CVE-2026-118764, and
+  GHSA-c859-jr93-m5j4, CVE-2026-140006, both moderate) by updating `typescript-eslint`
+  to 8.75.0, which accepts version 11. `npm audit` now reports 0 vulnerabilities.
 
 ## [0.5.1] - 2026-11-03
 

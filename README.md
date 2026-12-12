@@ -43,7 +43,7 @@ changes, update it there.
 
 | Technology | Version | Used for |
 |------------|---------|----------|
-| [Next.js](https://nextjs.org/) | 16.4.5 | App Router, prerendered routes |
+| [Next.js](https://nextjs.org/) | 16.5.1 | App Router, prerendered routes |
 | [React](https://react.dev/) | 19.3.1 | UI, with the React Compiler enabled |
 | [Tailwind CSS](https://tailwindcss.com/) | v4 | Styles. There is no config file; the theme is in `app/globals.css`. |
 | [shadcn/ui](https://ui.shadcn.com/) | - | Components in the new-york style, in `components/ui/` |
